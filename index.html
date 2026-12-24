@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karachi Marathon training plan</title>
+<meta name="claude:search" content="A day-by-day taper plan for a full marathon on Sunday 3 January 2027, with a countdown to race day and today's run highlighted. Each day lists distance, pace and notes, followed by race-day pacing, heat and hydration tips and a 5K race the week before. Looks like a running app's training calendar, with an orange accent and light and dark themes.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f8,#12161c);--card:light-dark(#fff,#1b222b);--ink:light-dark(#1b2430,#e8ecf1);--muted:light-dark(#5d6878,#9aa5b4);--line:light-dark(#e3e6ea,#2c3541);--acc:light-dark(#e04400,#ff7a3d);--soft:light-dark(#fff1ea,#2a2019);--rest:light-dark(#eef1f4,#222a34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:860px;margin:0 auto;padding:0 16px 48px}
+h1,h2,.big{font-family:"Arial Black",Archivo,system-ui,sans-serif}
+header{background:var(--acc);color:#fff;padding:28px 16px 24px}
+header .in{max-width:860px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;opacity:.92}
+.cd{text-align:right}.cd .big{font-size:clamp(44px,12vw,72px);line-height:1;font-weight:800}.cd small{display:block;font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.facts b{display:block;font-size:20px;font-family:"Arial Black",Archivo,system-ui,sans-serif}.facts span{color:var(--muted);font-size:14px}
+h2{font-size:24px;margin:32px 0 6px;line-height:1.15}
+.sub{color:var(--muted);margin:0 0 12px;font-size:15px}
+.day{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.day .d{font-weight:600;line-height:1.2}.day .d small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+.day .w{font-weight:600}.day .n{color:var(--muted);font-size:15px}
+.day .km{font-family:"Arial Black",Archivo,system-ui,sans-serif;font-weight:800;font-size:20px;white-space:nowrap}
+.day.rest{background:var(--rest)}.day.rest .w{color:var(--muted)}
+.day.key{border-color:var(--acc)}.day.key .km{color:var(--acc)}
+.day.past{opacity:.55}
+.day.today{outline:3px solid var(--acc);outline-offset:-1px;background:var(--soft)}
+.tag{display:inline-block;background:var(--acc);color:#fff;font-size:13px;font-weight:600;border-radius:99px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+.tot{font-size:15px;color:var(--muted);margin:4px 2px 0}
+.paces{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.paces div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.paces b{font-family:"Arial Black",Archivo,system-ui,sans-serif;font-size:26px;display:block;color:var(--acc)}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+footer{color:var(--muted);font-size:14px;margin-top:32px}
+@media(max-width:520px){.day{grid-template-columns:56px minmax(0,1fr)}.day .km{grid-column:2;font-size:17px}header .in{grid-template-columns:1fr}.cd{text-align:left}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div><h1>Karachi Marathon</h1><p>Sunday 3 January 2027 · Nishan-e-Pakistan · 6:30 AM start · goal 5:00 to 5:20</p></div>
+<div class="cd"><div class="big" id="cd">–</div><small id="cdl">days to go</small></div>
+</div></header>
+<main>
+<div class="facts">
+<div><b>6:30 AM</b><span>Start, report from 5:00 AM</span></div>
+<div><b>7 hours</b><span>Cut-off, full marathon</span></div>
+<div><b>7:05 /km</b><span>Goal pace</span></div>
+<div><b>7:30–8:15</b><span>Easy pace per km</span></div>
+</div>
+
+<h2>Week 1 · Mon 21 to Sun 27 Dec</h2>
+<p class="sub">Last training week, with a 5K race on Sunday.</p>
+<div id="w1"></div>
+<p class="tot">Week total: about 28 km</p>
+
+<h2>Week 2 · Mon 28 Dec to Sun 3 Jan</h2>
+<p class="sub">Race week: short easy runs, a few strides, lots of rest.</p>
+<div id="w2"></div>
+<p class="tot">Week total before race day: about 18 km</p>
+
+<h2>Paces</h2>
+<div class="paces">
+<div><b>7:30–8:15</b>Easy runs. You can talk in full sentences. Stay slower than 7:20.</div>
+<div><b>7:05</b>Goal pace, for a 5:00 finish. Controlled, not hard. 7:35 per km gives 5:20.</div>
+<div><b>5:18–5:27</b>POP Run 5K. 26:30 is a new best, 26:45 to 27:15 is close to your 26:46.</div>
+</div>
+
+<h2>Race day</h2>
+<div class="box"><ul>
+<li>Run the first 5 km at about 7:30 per km, then settle around 7:05. If you still feel good at 30 km, you can pick it up.</li>
+<li>The course is a flat out-and-back along Sea View Road and Do Darya Road, turning at Khayaban-e-Shajar by DHA Golf Club, so save energy for the return leg.</li>
+<li>Eat breakfast 2 to 3 hours before the start, something you've eaten before long runs.</li>
+<li>Nothing new on race day: shoes, kit, gels and breakfast should all be ones you've tested.</li>
+</ul></div>
+
+<h2>Xiaomi POP Run 5K · Sun 27 Dec</h2>
+<div class="box"><ul>
+<li>7:30 AM start at Nishan-e-Pakistan. You're racing it, aiming for 26:30.</li>
+<li>Run the first km at about 5:25, then pick it up after 3 km.</li>
+<li>Kits are handed out on the day from 6 to 7 AM, only to the first 1,200 runners. Bring a valid ID and proof that you posted your race card.</li>
+</ul></div>
+
+<h2>Karachi heat and hydration</h2>
+<div class="box"><ul>
+<li>Early mornings are the coolest part of the day, but it warms up quickly after sunrise and the sea air is humid.</li>
+<li>Do the remaining runs early in the morning, at race time where you can.</li>
+<li>Drink to thirst, and take electrolytes on any run over about 90 minutes.</li>
+<li>Use the Sat 26 Dec run to test exactly what you'll drink and eat during the race.</li>
+<li>Wear light, breathable kit and a cap for the return leg as the sun comes up.</li>
+</ul></div>
+
+<h2>Knee</h2>
+<div class="box">Every run has an easy fallback. If the knee hurts while running, stop that run and get it checked by a physio before the next hard day.</div>
+
+<footer>Plan updated 24 Dec 2026. Race details from the official race site, checked 21 Dec 2026.</footer>
+</main>
+<script>
+{
+const W1=[
+['2026-12-21','Mon 21','Rest or 30 min walk','','',''],
+['2026-12-22','Tue 22','Easy run','At 7:30 to 8:15 per km','8 km',''],
+['2026-12-23','Wed 23','Rest for your test','The quality session moved to Thursday','',''],
+['2026-12-24','Thu 24','Quality, after your test','2 km easy, then 3 × 2 km at 7:05 per km with 3 min easy jog between, then easy to finish. Tired or knee sore: 6 km easy instead','10 km','key'],
+['2026-12-25','Fri 25','Rest','','',''],
+['2026-12-26','Sat 26','Easy run','At 7:30 to 8:15 per km, starting at 6:30 AM, practising race drinks and gels','5 km',''],
+['2026-12-27','Sun 27','Xiaomi POP Run 5K race','7:30 AM start at Nishan-e-Pakistan. Target 26:30 to 27:15. Arrive by 6 AM for your kit','5 km','key']];
+const W2=[
+['2026-12-28','Mon 28','Rest','','',''],
+['2026-12-29','Tue 29','Easy run with strides','At 7:30 to 8:15 per km, with 4 × 100 m relaxed strides at the end','6 km',''],
+['2026-12-30','Wed 30','Quality','1.5 km easy, then 2 × 1 km at 7:05 per km with 3 min easy jog between, then easy to finish','5 km','key'],
+['2026-12-31','Thu 31','Easy run','At 7:30 to 8:15 per km','4 km',''],
+['2027-01-01','Fri 1 Jan','Rest','Collect your bib if collection is open (check the race\'s bib notice)','',''],
+['2027-01-02','Sat 2 Jan','Shakeout','At 7:30 to 8:15 per km plus 4 strides. Lay out kit, eat a familiar dinner, sleep early','3 km',''],
+['2027-01-03','Sun 3 Jan','Race day: Karachi Marathon','Arrive by 5:00 AM, start 6:30 AM. Target 7:05 to 7:35 per km','42.2 km','key']];
+const n=new Date(),p=x=>String(x).padStart(2,'0');
+const today=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate());
+const row=([d,l,w,note,km,k])=>{
+const rest=!km,c=['day',rest?'rest':'',k,d<today?'past':'',d===today?'today':''].join(' ');
+return `<div class="${c}"${d===today?' id="now"':''}><div class="d">${l.split(' ')[0]}<small>${l.split(' ').slice(1).join(' ')}</small></div><div><div class="w">${w}${d===today?'<span class="tag">Today</span>':''}</div>${note?`<div class="n">${note}</div>`:''}</div><div class="km">${km}</div></div>`};
+document.getElementById('w1').innerHTML=W1.map(row).join('');
+document.getElementById('w2').innerHTML=W2.map(row).join('');
+const race=new Date(2027,0,3),t0=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+const days=Math.round((race-t0)/864e5);
+const cd=document.getElementById('cd'),cl=document.getElementById('cdl');
+if(days>1){cd.textContent=days;cl.textContent='days to go'}
+else if(days===1){cd.textContent='1';cl.textContent='day to go'}
+else if(days===0){cd.textContent='Today';cl.textContent='Race day. Good luck!'}
+else{cd.textContent='Done';cl.textContent='Race finished'}
+const nowEl=document.getElementById('now');
+if(nowEl&&nowEl.getBoundingClientRect().top>innerHeight)nowEl.scrollIntoView({block:'center'});
+}
+</script>
+</body>
+</html>
